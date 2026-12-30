@@ -75,8 +75,16 @@ svg {display: block; width: 20px; height: 20px; flex: none}
 #atlas[data-zoomed] #hint {opacity: 0}
 #loading {
   position: absolute; left: var(--center-x); top: var(--center-y); transform: translate(-50%,-50%);
-  font-style: italic; letter-spacing: .04em; color: var(--bright); text-align: center;
+  font-style: italic; letter-spacing: .04em; color: var(--bright); text-align: center; pointer-events: none;
 }
+#loading button {pointer-events: auto}
+/* Over a scene that is still on show, the note needs a backing of its own. */
+#atlas[data-ready] #loading {
+  padding: 9px 20px 10px; width: max-content; max-width: 86vw;
+  background: #07111ae0; border: 1px solid var(--hairline); border-radius: 6px; box-shadow: 0 4px 24px #0008;
+  animation: arrive .25s;
+}
+@keyframes arrive {from {opacity: 0}}
 #atlas:not([data-ready]) #bounds {opacity: 0}
 
 header {
@@ -455,7 +463,7 @@ dialog::backdrop {background: #02040ac2; backdrop-filter: blur(6px)}
   footer {bottom: 2.2vh}
 }
 @media (prefers-reduced-motion:reduce) {
-  *,*::after,*::before {transition: none !important}
+  *,*::after,*::before {transition: none !important; animation: none !important}
 }
 @media (orientation: landscape) and (max-height: 355px) {
   #caption {width: 34vw}

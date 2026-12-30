@@ -7,7 +7,7 @@ import {ages, epochs, places, placesAt, slug, fromHash} from './atlas.js'
 const $ = id => document.getElementById(id)
 decorate()
 let { epoch, place } = fromHash(location.hash)
-let timer, player = 'idle', loading = false, visit = 0
+let timer, notice, player = 'idle', loading = false, visit = 0
 let labels = []
 const world = new World($('world'), $('bounds'), layout)
 if (!world.renderer) {
@@ -183,6 +183,19 @@ function pause() {
   if (player === 'playing') playback('paused')
 }
 
+// The last scene stays up until the next map arrives. Say so when that takes a
+// while, but not when it is quick or while the first map is being drawn.
+function announce() {
+  const note=$('loading'), first=!$('atlas').dataset.ready
+  const show=() => {
+    note.textContent = first ? 'Drawing the world…' : 'Loading the '+epoch.title.replace('The ','')+'…'
+    note.hidden = false
+  }
+  clearTimeout(notice)
+  if (note.hidden) notice = setTimeout(show,500)
+  else show()
+}
+
 async function navigate(next, target, autoplay=false, pop=false) {
   if (!next) return
   const current = ++visit
@@ -198,11 +211,13 @@ async function navigate(next, target, autoplay=false, pop=false) {
   timeline()
   if (changed) {
     loading = true
+    announce()
     $('labels').style.opacity = 0
     try {
       await world.show(epoch,place)
     } catch (error) {
       if (current !== visit) return
+      clearTimeout(notice)
       playback('idle')
       console.error(error)
       $('loading').innerHTML = 'The map could not load. '
@@ -218,6 +233,7 @@ async function navigate(next, target, autoplay=false, pop=false) {
   makeLabels()
   layout(world)
   $('atlas').dataset.ready = 'true'
+  clearTimeout(notice)
   $('loading').hidden = true
   $('labels').style.opacity = 1
 }
