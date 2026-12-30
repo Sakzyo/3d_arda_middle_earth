@@ -1,8 +1,8 @@
 # Atlas of Arda
 
-Open [Atlas-of-Arda.html](output/Atlas-of-Arda.html) in a modern browser. The file contains the Three.js scene, relief maps, fonts, and the chronicle. It works offline.
+**[Open the atlas](https://sakzyo.github.io/3d_arda_middle_earth/)** in a modern browser.
 
-The file is generated and is not kept in git. In a fresh clone, run `npm ci` and `npm run offline` to make it.
+For a copy that works offline, run `npm ci` and `npm run offline`. This writes `output/Atlas-of-Arda.html`, a single file with the Three.js scene, relief maps, fonts, and the chronicle.
 
 ## Reading the world
 
@@ -11,9 +11,9 @@ The atlas opens in T.A. 3018. Choose an age or press Play to start with the Two 
 - Drag the globe to rotate. On the early flat world, drag to turn or tilt the disc. Zoom in to pan across it.
 - Scroll, pinch, or use the zoom buttons. Select a place name or a gold marker to read about it. More names appear as you zoom.
 - Select a building or use **Search places → 3D landmarks** to visit one of 25 modeled sites. Drag sideways to orbit and vertically to change the viewing angle. Scroll or pinch to inspect details. Zoom out to return to panning, or press Home to show the whole world.
-- Try the seven tiers of [Minas Tirith](output/Atlas-of-Arda.html#third/minas-tirith), the lane up to Bag End in [the Shire](output/Atlas-of-Arda.html#third/shire), or the town of Dale below [Erebor](output/Atlas-of-Arda.html#third/erebor). [Gondolin](output/Atlas-of-Arda.html#first/gondolin) and [Armenelos](output/Atlas-of-Arda.html#second/armenelos) take you back to the flat world. [Mount Doom](output/Atlas-of-Arda.html#third/doom) has an orbitable crater.
+- Try the seven tiers of [Minas Tirith](https://sakzyo.github.io/3d_arda_middle_earth/#third/minas-tirith), the lane up to Bag End in [the Shire](https://sakzyo.github.io/3d_arda_middle_earth/#third/shire), or the town of Dale below [Erebor](https://sakzyo.github.io/3d_arda_middle_earth/#third/erebor). [Gondolin](https://sakzyo.github.io/3d_arda_middle_earth/#first/gondolin) and [Armenelos](https://sakzyo.github.io/3d_arda_middle_earth/#second/armenelos) take you back to the flat world. [Mount Doom](https://sakzyo.github.io/3d_arda_middle_earth/#third/doom) has an orbitable crater.
 - In **Layers**, switch off **3D structures** for a clear view of the land. Selecting a modeled site in search restores the buildings.
-- While orbiting a site, change the age to compare it from the same angle. Try [Annúminas](output/Atlas-of-Arda.html#third/annuminas) from the Third to the Fourth Age or [Valmar](output/Atlas-of-Arda.html#trees/valmar) from the Years of the Trees to the First Age. If the site disappears or the world changes shape, the camera returns to the world view.
+- While orbiting a site, change the age to compare it from the same angle. Try [Annúminas](https://sakzyo.github.io/3d_arda_middle_earth/#third/annuminas) from the Third to the Fourth Age or [Valmar](https://sakzyo.github.io/3d_arda_middle_earth/#trees/valmar) from the Years of the Trees to the First Age. If the site disappears or the world changes shape, the camera returns to the world view.
 - Use **Search places** to find locations across time. For example, searching for Númenor from the Third Age opens the island before the Downfall.
 - Choose **Second Age**, then **See the Downfall** to watch the transition to a round world.
 - In **Layers**, enable **Lost lands** to compare drowned shores with the later map. The globe turns west to show Beleriand and Númenor. Select a gold name to visit its earlier age.
@@ -23,45 +23,45 @@ Use the arrow keys to move the map, + and − to zoom, Home to recenter, / to se
 
 ## Architecture and surface detail
 
-All 25 sites switch from a lightweight silhouette to a detailed model on approach. In [Rivendell](output/Atlas-of-Arda.html#third/rivendell), follow the path down to the single arch of the bridge, then orbit the ravine to find the falls behind the house. At [the Grey Havens](output/Atlas-of-Arda.html#third/havens), white swan-ships lie along the jetties and others are already under sail. In [Lothlórien](output/Atlas-of-Arda.html#third/lorien), look between the golden crowns for the platforms and the white hall in the tallest tree.
+All 25 sites switch from a lightweight silhouette to a detailed model on approach. In [Rivendell](https://sakzyo.github.io/3d_arda_middle_earth/#third/rivendell), follow the path down to the single arch of the bridge, then orbit the ravine to find the falls behind the house. At [the Grey Havens](https://sakzyo.github.io/3d_arda_middle_earth/#third/havens), white swan-ships lie along the jetties and others are already under sail. In [Lothlórien](https://sakzyo.github.io/3d_arda_middle_earth/#third/lorien), look between the golden crowns for the platforms and the white hall in the tallest tree.
 
-Every site is modelled at believable scale. [Minas Tirith](output/Atlas-of-Arda.html#third/minas-tirith), [Edoras](output/Atlas-of-Arda.html#third/edoras) and Rivendell are in `src/realms.js`. Minas Tirith uses the figures in *The Lord of the Rings*: the Citadel stands 700 feet above the Gate and the White Tower rises 300 feet more. The width of the city, the plan of Rivendell and the houses of Edoras are conjectural. Minas Tirith faces east, Edoras faces north and Rivendell opens to the west, so each is first seen with its own mountains behind it. Their hills and cliffs take their colours from the map underneath. On the globe, simpler versions stand in for them.
+Every site is modelled at believable scale. [Minas Tirith](https://sakzyo.github.io/3d_arda_middle_earth/#third/minas-tirith), [Edoras](https://sakzyo.github.io/3d_arda_middle_earth/#third/edoras) and Rivendell are in `src/realms.js`. Minas Tirith uses the figures in *The Lord of the Rings*: the Citadel stands 700 feet above the Gate and the White Tower rises 300 feet more. The width of the city, the plan of Rivendell and the houses of Edoras are conjectural. Minas Tirith faces east, Edoras faces north and Rivendell opens to the west, so each is first seen with its own mountains behind it. Their hills and cliffs take their colours from the map underneath. On the globe, simpler versions stand in for them.
 
 Four strongholds in `src/fortresses.js` follow the same approach, and share its tools in `src/shapes.js`.
 
-- [Helm’s Deep](output/Atlas-of-Arda.html#third/helms-deep) opens to the north-west, with the Hornburg on its rock, the Deeping Wall across the gorge and the horns of Thrihyrne behind. Helm’s Dike is drawn closer to the wall than the two furlongs in the book.
-- [Isengard](output/Atlas-of-Arda.html#third/isengard) is a mile across. Orthanc is drawn about half as tall again as its 500 feet, so that its horns can be seen. In the [Fourth Age](output/Atlas-of-Arda.html#fourth/isengard) the ring is gone and the Treegarth grows around a lake.
-- [Erebor](output/Atlas-of-Arda.html#third/erebor) is a single peak with six spurs, after Thrór’s map. The Front Gate and the town of Dale are enlarged.
-- [Barad-dûr](output/Atlas-of-Arda.html#third/barad-dur) faces west across an iron bridge, towards Mount Doom. Tolkien gives no measurements for it, so its size is conjectural.
+- [Helm’s Deep](https://sakzyo.github.io/3d_arda_middle_earth/#third/helms-deep) opens to the north-west, with the Hornburg on its rock, the Deeping Wall across the gorge and the horns of Thrihyrne behind. Helm’s Dike is drawn closer to the wall than the two furlongs in the book.
+- [Isengard](https://sakzyo.github.io/3d_arda_middle_earth/#third/isengard) is a mile across. Orthanc is drawn about half as tall again as its 500 feet, so that its horns can be seen. In the [Fourth Age](https://sakzyo.github.io/3d_arda_middle_earth/#fourth/isengard) the ring is gone and the Treegarth grows around a lake.
+- [Erebor](https://sakzyo.github.io/3d_arda_middle_earth/#third/erebor) is a single peak with six spurs, after Thrór’s map. The Front Gate and the town of Dale are enlarged.
+- [Barad-dûr](https://sakzyo.github.io/3d_arda_middle_earth/#third/barad-dur) faces west across an iron bridge, towards Mount Doom. Tolkien gives no measurements for it, so its size is conjectural.
 
 Four sites from the flat world are in `src/elderdays.js`.
 
-- [Gondolin](output/Atlas-of-Arda.html#first/gondolin) covers the flat top of Amon Gwareth in the vale of Tumladen. The road from its great stair leads to the ravine of the seven gates, on the south-west. The southern mountains are drawn lower than the rest so that the city can be seen.
-- [Tirion](output/Atlas-of-Arda.html#first/tirion) climbs the green hill of Túna in terraces, up to the Mindon and its silver lamp. It looks east over the bay.
-- [Armenelos](output/Atlas-of-Arda.html#second/armenelos) is shown about S.A. 1600, long before Sauron’s temple. Its ring streets, aqueduct and farmland are conjectural. Meneltarma rises behind it.
-- [Angband](output/Atlas-of-Arda.html#first/angband) opens to the south beneath the three peaks of Thangorodrim, with the rivers of fire of the year 455.
+- [Gondolin](https://sakzyo.github.io/3d_arda_middle_earth/#first/gondolin) covers the flat top of Amon Gwareth in the vale of Tumladen. The road from its great stair leads to the ravine of the seven gates, on the south-west. The southern mountains are drawn lower than the rest so that the city can be seen.
+- [Tirion](https://sakzyo.github.io/3d_arda_middle_earth/#first/tirion) climbs the green hill of Túna in terraces, up to the Mindon and its silver lamp. It looks east over the bay.
+- [Armenelos](https://sakzyo.github.io/3d_arda_middle_earth/#second/armenelos) is shown about S.A. 1600, long before Sauron’s temple. Its ring streets, aqueduct and farmland are conjectural. Meneltarma rises behind it.
+- [Angband](https://sakzyo.github.io/3d_arda_middle_earth/#first/angband) opens to the south beneath the three peaks of Thangorodrim, with the rivers of fire of the year 455.
 
 Three quieter places are in `src/homelands.js`.
 
-- [The Shire](output/Atlas-of-Arda.html#third/shire) shows Hobbiton from the south, as in Tolkien’s painting: the Mill and the bridge over the Water, and the lane that climbs past Bagshot Row to Bag End. The doors and the Hill are enlarged, and the Brandywine is drawn much closer than it should be. In the [Fourth Age](output/Atlas-of-Arda.html#fourth/shire) a mallorn stands in the Party Field in place of the old tree.
-- [Bree](output/Atlas-of-Arda.html#third/bree) lies on the western side of its hill, inside a dike and hedge with two gates. The Prancing Pony stands on the road, with its two wings running back into the slope.
-- [The Grey Havens](output/Atlas-of-Arda.html#third/havens) line both shores where the Lune meets the gulf. The three White Towers stand on their hill to the east, closer than in the book.
+- [The Shire](https://sakzyo.github.io/3d_arda_middle_earth/#third/shire) shows Hobbiton from the south, as in Tolkien’s painting: the Mill and the bridge over the Water, and the lane that climbs past Bagshot Row to Bag End. The doors and the Hill are enlarged, and the Brandywine is drawn much closer than it should be. In the [Fourth Age](https://sakzyo.github.io/3d_arda_middle_earth/#fourth/shire) a mallorn stands in the Party Field in place of the old tree.
+- [Bree](https://sakzyo.github.io/3d_arda_middle_earth/#third/bree) lies on the western side of its hill, inside a dike and hedge with two gates. The Prancing Pony stands on the road, with its two wings running back into the slope.
+- [The Grey Havens](https://sakzyo.github.io/3d_arda_middle_earth/#third/havens) line both shores where the Lune meets the gulf. The three White Towers stand on their hill to the east, closer than in the book.
 
 Four places along the Great River and its mountains are in `src/anduin.js`.
 
-- [Khazad-dûm](output/Atlas-of-Arda.html#third/moria) opens to the east over Dimrill Dale and the Mirrormere, below Caradhras, Celebdil and Fanuidhol. The Doors of Durin are cut into the cliff on the far side. Until the [Downfall](output/Atlas-of-Arda.html#second/moria) the halls are lit and the gates whole. Later they lie broken. The gates are enlarged.
-- [Lothlórien](output/Atlas-of-Arda.html#third/lorien) shows Caras Galadhon on its hill, inside a fosse and a green wall. Cerin Amroth is drawn much closer than in the book.
-- [Osgiliath](output/Atlas-of-Arda.html#downfall/osgiliath) stands on both banks of the Anduin, with the Dome of Stars beside its bridge. In the [Third Age](output/Atlas-of-Arda.html#third/osgiliath) the bridge is broken and the city in ruins. Its street plan is conjectural.
-- [Dol Guldur](output/Atlas-of-Arda.html#third/dol-guldur) crowns a bare hill in the south of Mirkwood. Tolkien describes little of it, so the fortress is conjectural.
+- [Khazad-dûm](https://sakzyo.github.io/3d_arda_middle_earth/#third/moria) opens to the east over Dimrill Dale and the Mirrormere, below Caradhras, Celebdil and Fanuidhol. The Doors of Durin are cut into the cliff on the far side. Until the [Downfall](https://sakzyo.github.io/3d_arda_middle_earth/#second/moria) the halls are lit and the gates whole. Later they lie broken. The gates are enlarged.
+- [Lothlórien](https://sakzyo.github.io/3d_arda_middle_earth/#third/lorien) shows Caras Galadhon on its hill, inside a fosse and a green wall. Cerin Amroth is drawn much closer than in the book.
+- [Osgiliath](https://sakzyo.github.io/3d_arda_middle_earth/#downfall/osgiliath) stands on both banks of the Anduin, with the Dome of Stars beside its bridge. In the [Third Age](https://sakzyo.github.io/3d_arda_middle_earth/#third/osgiliath) the bridge is broken and the city in ruins. Its street plan is conjectural.
+- [Dol Guldur](https://sakzyo.github.io/3d_arda_middle_earth/#third/dol-guldur) crowns a bare hill in the south of Mirkwood. Tolkien describes little of it, so the fortress is conjectural.
 
 Four cities are in `src/cities.js`. Their plans are conjectural.
 
-- [Umbar](output/Atlas-of-Arda.html#third/umbar) lies inside its cape, with a harbour between two moles. The sails of the fleet change with its rulers. The white pillar that marks the landing of Ar-Pharazôn stands after the [Downfall](output/Atlas-of-Arda.html#downfall/umbar) and lies fallen by the end of the Third Age.
-- [Annúminas](output/Atlas-of-Arda.html#fourth/annuminas) climbs from the southern shore of Lake Evendim to the hall of the kings. In the [Third Age](output/Atlas-of-Arda.html#third/annuminas) it is deserted. The lake is drawn further south than on the map so that it meets the quays.
-- [Valmar](output/Atlas-of-Arda.html#trees/valmar) is a round city of bell-towers and domes. The Ring of Doom and the Two Trees stand outside its western gate. In later ages the Trees are dead.
-- [Eregion](output/Atlas-of-Arda.html#second/eregion) shows Ost-in-Edhil, with the House of the Mírdain at the top of its stair and forges along the stream.
+- [Umbar](https://sakzyo.github.io/3d_arda_middle_earth/#third/umbar) lies inside its cape, with a harbour between two moles. The sails of the fleet change with its rulers. The white pillar that marks the landing of Ar-Pharazôn stands after the [Downfall](https://sakzyo.github.io/3d_arda_middle_earth/#downfall/umbar) and lies fallen by the end of the Third Age.
+- [Annúminas](https://sakzyo.github.io/3d_arda_middle_earth/#fourth/annuminas) climbs from the southern shore of Lake Evendim to the hall of the kings. In the [Third Age](https://sakzyo.github.io/3d_arda_middle_earth/#third/annuminas) it is deserted. The lake is drawn further south than on the map so that it meets the quays.
+- [Valmar](https://sakzyo.github.io/3d_arda_middle_earth/#trees/valmar) is a round city of bell-towers and domes. The Ring of Doom and the Two Trees stand outside its western gate. In later ages the Trees are dead.
+- [Eregion](https://sakzyo.github.io/3d_arda_middle_earth/#second/eregion) shows Ost-in-Edhil, with the House of the Mírdain at the top of its stair and forges along the stream.
 
-The first works raised in Arda are in `src/lamps.js`. [Illuin](output/Atlas-of-Arda.html#lamps/illuin) and [Ormal](output/Atlas-of-Arda.html#lamps/ormal) are pillars several times the height of the hills around them. [Utumno](output/Atlas-of-Arda.html#lamps/utumno) is mostly underground: a gate in a cliff, a court with a shaft to the pits, and towers on the rock above. Snow covers it in the [Years of the Trees](output/Atlas-of-Arda.html#trees/utumno). All three designs are conjectural.
+The first works raised in Arda are in `src/lamps.js`. [Illuin](https://sakzyo.github.io/3d_arda_middle_earth/#lamps/illuin) and [Ormal](https://sakzyo.github.io/3d_arda_middle_earth/#lamps/ormal) are pillars several times the height of the hills around them. [Utumno](https://sakzyo.github.io/3d_arda_middle_earth/#lamps/utumno) is mostly underground: a gate in a cliff, a court with a shaft to the pits, and towers on the rock above. Snow covers it in the [Years of the Trees](https://sakzyo.github.io/3d_arda_middle_earth/#trees/utumno). All three designs are conjectural.
 
 A worker (`src/builder.js`) builds each detailed model, starting with the best-known sites of an age and moving whichever one you visit to the front. The light version stands in until it is ready, usually within a second. The atlas keeps the eight models used most recently, or four on a small screen, and releases those of other ages, so memory stays level.
 
@@ -118,6 +118,8 @@ npm run dev
 | `npm run terrain` | Rebuild geographic textures from the original control points |
 | `npm run terrain -- detail` | Rebuild only the high-resolution western region |
 | `node cartography/sky.js` | Rebuild the seeded star field |
+
+Each push to `main` runs the unit tests and then publishes the website through `.github/workflows/pages.yml`.
 
 The browser checks use Playwright Chromium. Install it with `npx playwright install chromium` if needed. Pass a local URL after `npm run test:browser --` to test another build.
 
