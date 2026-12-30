@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" color="#e5c48d" fill="currentColor">
+  <defs>
+    <path id="star" d="M0-5 .9-1.25 3.32-3.32 1.32-.86 5 0 1.32.86 3.32 3.32 .9 1.25 0 5-.9 1.25-3.32 3.32-1.32.86-5 0-1.32-.86-3.32-3.32-.9-1.25Z"/>
+    <g id="half">
+      <path d="M38.8 62C39 57 38.7 53 35 50C29 45 22.3 46 16 42S9 34 8 31C12 37 16 40 23 41C20.3 38 21 33 17 30C22 31 22 37 26 39C30 41 34 41 37 44C36 39 32 36 28 33S23 26 23 20C25 26 28 30 33 32C31 30 32 24 35 20C33 28 37 31 40 33L40 62Z"/>
+      <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+        <path d="M37 49C30 45 26 53 19 48M28 48C21 54 19 53 16 53M21 43C15 42 14 48 9 43M33 37Q28 36 26 27M33 34C28 27 32 23 28 18M20 32C18 30 14 30 13 26M30 32C23 31 21 29 18 23M19 41C13 37 16 36 12 33M40 58C38 67 27 61 24 65M40 61Q34 61 28 56M37 63Q35 69 29 70"/>
+      </g>
+      <path d="M14 31Q7 31 7 26Q12 25 14 31M19 27Q13 23 16 20Q20 22 19 27M29 22Q24 20 26 15Q30 17 29 22M17 38Q12 35 15 32Q19 35 17 38M17 48Q11 50 9 47Q13 45 17 48M24 52Q21 57 17 56Q19 52 24 52M29 40Q24 40 24 35Q28 36 29 40M32 52Q28 55 24 53Q28 49 32 52M34 24Q32 19 36 16Q38 21 34 24"/>
+      <use href="#star" transform="translate(6 22) scale(.72)"/>
+      <use href="#star" transform="translate(15 13) scale(.81)"/>
+      <use href="#star" transform="translate(27 7) scale(.76)"/>
+    </g>
+  </defs>
+  <use href="#half"/><use href="#half" transform="translate(80 0) scale(-1 1)"/>
+  <path d="M40 11C42 18 39 22 44 26Q41 26 40 32Q38 26 36 26C41 22 38 18 40 11M38 57L40 42 42 57Q43 64 51 67Q43 66 40 70Q37 66 29 67Q37 64 38 57M40 68L42 72 40 78 38 72Z"/>
+  <use href="#star" transform="translate(40 5)"/>
+</svg>

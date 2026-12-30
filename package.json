@@ -1,0 +1,26 @@
+{
+  "name": "atlas-of-arda",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "terrain": "node cartography/generate.js",
+    "test": "node --test",
+    "test:browser": "node tests/browser.mjs",
+    "offline": "node scripts/standalone.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.2.0",
+    "@fontsource/cormorant-garamond": "^5.2.0",
+    "@fontsource/eb-garamond": "^5.2.0",
+    "three": "0.186.0"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2",
+    "sharp": "0.35.5",
+    "simplex-noise": "4.0.3",
+    "vite": "7.3.6"
+  }
+}
